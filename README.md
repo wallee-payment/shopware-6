@@ -13,10 +13,10 @@ The wallee Payment Plugin integrates modern payment processing into Shopware 6, 
 - **wallee Account:** Obtain `Space ID`, `User ID`, and `API Key` from the [wallee Dashboard](https://app-wallee.com/).
 
 ## Documentation
-- For English documentation click [here](documentationBaseUrl/shopware-6/6.3.1/docs/en/documentation.html)
-- Für die deutsche Dokumentation klicken Sie [hier](documentationBaseUrl/shopware-6/6.3.1/docs/de/documentation.html)
-- Pour la documentation Française, cliquez [ici](documentationBaseUrl/shopware-6/6.3.1/docs/fr/documentation.html)
-- Per la documentazione in tedesco, clicca [qui](documentationBaseUrl/shopware-6/6.3.1/docs/it/documentation.html)
+- For English documentation click [here](documentationBaseUrl/shopware-6/6.3.2/docs/en/documentation.html)
+- Für die deutsche Dokumentation klicken Sie [hier](documentationBaseUrl/shopware-6/6.3.2/docs/de/documentation.html)
+- Pour la documentation Française, cliquez [ici](documentationBaseUrl/shopware-6/6.3.2/docs/fr/documentation.html)
+- Per la documentazione in tedesco, clicca [qui](documentationBaseUrl/shopware-6/6.3.2/docs/it/documentation.html)
 
 ## Installation
 
